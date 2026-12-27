@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SCRUM-38 · What stands out · four layouts</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="proto" aria-label="Prototype controls">
+  <div class="proto-row">
+    <strong>SCRUM-38 prototype</strong><span class="fake">Made-up data</span>
+    <nav class="seg" aria-label="Layout" id="variants"></nav>
+  </div>
+  <p id="variant-note"></p>
+</header>
+<main class="app-shell">
+  <aside class="sidebar" aria-label="Main navigation">
+    <div class="brand"><img src="swanpan-logo.webp" width="939" height="204" alt="Swanpan"></div>
+    <p class="nav-label">Workspace</p>
+    <div class="nav">
+      <span class="nav-item">Import CSV</span><span class="nav-item">Transactions</span>
+      <span class="nav-item active">Dashboard</span><span class="nav-item">Settings</span>
+    </div>
+  </aside>
+  <section class="app-frame">
+    <section class="topbar">
+      <div class="title"><p class="eyebrow">Report Dashboard</p><h1>Report dashboard</h1></div>
+      <span class="user-chip"><span class="avatar">D</span>demo@example.com</span>
+    </section>
+    <div class="report-stack">
+      <section class="panel glance" id="glance" aria-label="Monthly glance"></section>
+      <section class="panel wso" id="wso" aria-label="What stands out"></section>
+      <section class="panel spending" id="table" aria-label="Spending table"></section>
+    </div>
+    <p class="disclaimer">Reports and category groupings are for informational purposes only and do not constitute financial, accounting, or tax advice. Always verify totals against official bank statements.</p>
+  </section>
+</main>
+<dialog id="drawer" aria-labelledby="drawer-title"></dialog>
+<div id="toast" role="status" popover="manual"></div>
+<script src="data.js"></script>
+<script src="insights.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
